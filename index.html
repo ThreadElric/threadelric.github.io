@@ -43,7 +43,7 @@
       <img alt="" src="assets/me@mobile.jpg" data-placeholder="F" />
       <div class="profile__inner text-secondary text-body">
         <h1 class="text-primary text-title">Fred</h1>
-        <h2 class="text-secondary">Dev</h2>
+        <p class="text-secondary">Dev</p>
         <p class="text-secondary text-body">Café, running et café.</p>
         <a href="https://github.com/ThreadElric">threadelric</a>
       </div>
@@ -54,7 +54,7 @@
       <h2 class="text-primary text-title row">
         Dev Front Web <span class="text-secondary">leboncoin</span>
       </h2>
-      <h3 class="text-secondary text-small">2019-<span id="now"></span></h3>
+      <p class="text-secondary text-small"><time datetime="2019">2019</time>-<time id="now"></time></p>
       <div class="text-body">
         Développement du parcours d'achat d'article et d'options de visibilité pour les annonces
         <ul role="list">
@@ -68,7 +68,7 @@
       <h2 class="text-primary text-title row">
         Dev FullStack <span class="text-secondary">Withings</span>
       </h2>
-      <h3 class="text-secondary text-small">2017-2019</h3>
+      <p class="text-secondary text-small"><time datetime="2017">2017</time>-<time datetime="2019">2019</time></p>
       <div class="text-body">
         Migration de l'outil interne en PHP/Slim vers une architecture full JS
         <ul role="list">
@@ -82,7 +82,7 @@
       <h2 class="text-primary text-title row">
         Dev FullStack <span class="text-secondary">Pertimm</span>
       </h2>
-      <h3 class="text-secondary text-small">2013-2016</h3>
+      <p class="text-secondary text-small"><time datetime="2013">2013</time>-<time datetime="2016">2016</time></p>
       <div class="text-body">
         Evolutions fonctionnelles du back-office pour un moteur de recherche e-Commerce et customisations
         client.
@@ -102,7 +102,7 @@
       <h2 class="text-primary text-title row">
         Dev FullStack <span class="text-secondary">ILObjects</span>
       </h2>
-      <h3 class="text-secondary text-small">2007-2013</h3>
+      <p class="text-secondary text-small"><time datetime="2007">2007</time>-<time datetime="2013">2013</time></p>
       <div class="text-body">
         Développement d'un site e-Commerce : librairie en ligne
         Spécifications des interfaces web et mobile dédiées à la recherche dans
@@ -114,6 +114,7 @@
     const nowElement = document.getElementById('now')
     const year = new Date().getFullYear()
     nowElement.textContent = year
+    nowElement.dateTime = year
   </script>
 </body>
 
