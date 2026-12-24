@@ -1,4 +1,8 @@
 /* reset */
+:root{
+  color-scheme: light dark;
+}
+
 html {
   box-sizing: border-box;
 }
@@ -16,7 +20,7 @@ html {
 body {
   font-family: sans-serif;
   line-height: 1.55;
-  font-size: 16px;
+  color: var(--text-primary);
 }
 
 h1,
@@ -45,7 +49,7 @@ ul > li::before {
   --size: 0.25rem;
   content: "";
   border-radius: 50%;
-  background-color: black;
+  background-color: currentColor;
   flex: 0 0 var(--size);
   height: var(--size);
   width: var(--size);
@@ -55,11 +59,7 @@ ul > li::before {
 /* BRANDS */
 
 .surface-0-dp {
-  background-color: hsl(210, 25%, 96%);
-}
-
-.surface-6-dp {
-  background-color: hsl(210, 25%, 98%);
+  background-color: var(--surface-0-dp);
 }
 
 /* TEXTS */
@@ -75,11 +75,6 @@ ul > li::before {
 .text-title {
   font-size: var(--text-title);
   font-weight: bold;
-}
-
-.text-subtitle {
-  font-size: var(--text-subtitle);
-  font-weight: normal;
 }
 
 .text-body {
@@ -153,11 +148,14 @@ a[href^="https://"]::after {
   color: var(--text-secondary);
   transition: transform 300ms ease-in;
 }
+
 @media (hover: hover) {
   a:hover {
     text-decoration: underline;
   }
+}
 
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
   a[href^="https://"]:hover::after {
     transform: translate(5px);
   }
@@ -167,6 +165,7 @@ a[href^="https://"]::after {
 /* BLOCKS */
 
 .tile {
+  background-color: var(--surface-tile);
   box-shadow: var(--box-shadow-1), var(--box-shadow-2), var(--box-shadow-3);
   border-radius: var(--border-radius-normal);
 }

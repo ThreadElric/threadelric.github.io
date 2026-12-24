@@ -2,9 +2,10 @@
 <html lang="fr">
 
 <head>
-  <title>ThreadElric's page</title>
+  <title>Page de ThreadElric</title>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark">
   <style>
     :root {
       --page-max-width: 1024px;
@@ -13,29 +14,22 @@
       --spacing-1: 1rem;
       --spacing-1-5: 1.5rem;
 
-      /* 210, 25%, 73% */
       --brand-hue: 210;
-      --brand-saturation: 25%;
-      --brand-light: 73%;
 
-      --brand: hsl(var(--brand-hue) var(--brand-saturation) var(--brand-light));
-
-      --text-primary: hsl(210 25% 10%);
-      --text-secondary: hsl(210 25% 30%);
+      --text-primary: light-dark(hsl(210 25% 10%), hsl(210 25% 92%));
+      --text-secondary: light-dark(hsl(210 25% 30%), hsl(210 20% 72%));
 
       --text-title: 1.25rem;
-      --text-subtitle: 1.10rem;
       --text-body: 1rem;
       --text-small: 0.95rem;
 
-      --surface-0-dp: hsl(var(--brand-hue) 25% 90%);
-      --surface-2-dp: hsl(var(--brand-hue) 20% 70%);
-      --surface-4-dp: hsl(var(--brand-hue) 20% 70%);
-      --surface-6-dp: hsl(var(--brand-hue) 42% 98%);
+      --surface-0-dp: light-dark(hsl(var(--brand-hue) 25% 96%), hsl(var(--brand-hue) 20% 10%));
+      --surface-2-dp: light-dark(hsl(var(--brand-hue) 20% 70%), hsl(var(--brand-hue) 15% 30%));
+      --surface-tile: light-dark(transparent, hsl(var(--brand-hue) 20% 14%));
 
-      --box-shadow-1: 0 8px 48px hsl(0, 0%, 93%);
-      --box-shadow-2: 0 4px 8px hsl(210, 7%, 28%, 0.06);
-      --box-shadow-3: 0 0 1px hsl(210, 7%, 28%, 0.36);
+      --box-shadow-1: 0 8px 48px light-dark(hsl(0 0% 93%), transparent);
+      --box-shadow-2: 0 4px 8px hsl(210 7% 28% / 0.06);
+      --box-shadow-3: 0 0 1px light-dark(hsl(210 7% 28% / 0.36), hsl(210 10% 60% / 0.4));
 
       --border-radius-normal: 8px;
     }
@@ -58,12 +52,12 @@
   <main class="page grid-2">
     <section class="box tile">
       <h2 class="text-primary text-title row">
-        Dev Front Web<span class="text-secondary">leboncoin</span>
+        Dev Front Web <span class="text-secondary">leboncoin</span>
       </h2>
       <h3 class="text-secondary text-small">2019-<span id="now"></span></h3>
       <div class="text-body">
         Développement du parcours d'achat d'article et d'options de visibilité pour les annonces
-        <ul>
+        <ul role="list">
           <li>Gestion de la page d'achat</li>
           <li>Page de souscription aux options</li>
           <li>React/Typescript/Tailwind</li>
@@ -72,12 +66,12 @@
     </section>
     <section class="box tile">
       <h2 class="text-primary text-title row">
-        Dev FullStack<span class="text-secondary">Withings</span>
+        Dev FullStack <span class="text-secondary">Withings</span>
       </h2>
       <h3 class="text-secondary text-small">2017-2019</h3>
       <div class="text-body">
         Migration de l'outil interne en PHP/Slim vers une architecture full JS
-        <ul>
+        <ul role="list">
           <li>Ajouts fonctionnels des interfaces existantes (PHP, Backbone/Marionnette)</li>
           <li>Nouvelle architecture JS avec React/Redux pour le front-end et la gestion de
             l'état de l'application. Webpack pour l'asset pipeline</li>
@@ -86,14 +80,14 @@
     </section>
     <section class="box tile">
       <h2 class="text-primary text-title row">
-        Dev FullStack<span class="text-secondary">Pertimm</span>
+        Dev FullStack <span class="text-secondary">Pertimm</span>
       </h2>
       <h3 class="text-secondary text-small">2013-2016</h3>
       <div class="text-body">
         Evolutions fonctionnelles du back-office pour un moteur de recherche e-Commerce et customisations
         client.
         <div>
-          <ul>
+          <ul role="list">
             <li>Constitution ou amélioration des interfaces du back-office et des
               démonstrateurs (PHP, Ruby on
               Rails)</li>
@@ -106,7 +100,7 @@
     </section>
     <section class="box tile">
       <h2 class="text-primary text-title row">
-        Dev FullStack<span class="text-secondary">ILObjects</span>
+        Dev FullStack <span class="text-secondary">ILObjects</span>
       </h2>
       <h3 class="text-secondary text-small">2007-2013</h3>
       <div class="text-body">
@@ -119,7 +113,7 @@
   <script>
     const nowElement = document.getElementById('now')
     const year = new Date().getFullYear()
-    nowElement.innerText= year
+    nowElement.textContent = year
   </script>
 </body>
 
